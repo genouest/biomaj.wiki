@@ -15,13 +15,13 @@ A bank is updated only under certain conditions and configuration
 
 2. If no_release
 
-
+```
     get release from last updated file dae
-
+```
 
 2. if release could be extracted:
 
-
+```
     if last session was successful (no update needed or full updated completed)
       if release in existing production directories
          do not update
@@ -29,3 +29,4 @@ A bank is updated only under certain conditions and configuration
     else
       if failure occured in download
         update
+```
