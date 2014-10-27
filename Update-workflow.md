@@ -1,5 +1,7 @@
 A bank is updated only under certain conditions and configuration
 
+if fromscratch option is set, bank is fully updated in any case
+
 Get release from remote server
 
 ```
