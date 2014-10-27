@@ -1,6 +1,6 @@
 A bank is updated only under certain conditions and configuration
 
-1. Get release from remote server
+Get release from remote server
 
 ```
     If release.file not empty:
@@ -13,13 +13,13 @@ A bank is updated only under certain conditions and configuration
     else no_release
 ```
 
-2. If no_release
+If no_release
 
 ```
     get release from last updated file dae
 ```
 
-2. if release could be extracted:
+if release could be extracted:
 
 ```
     if last session was successful (no update needed or full updated completed)
