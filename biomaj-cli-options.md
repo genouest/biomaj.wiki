@@ -6,6 +6,6 @@ Command line option / option name: description
     [OPTIONAL]
     --bank=xx / release: Get status details of bank
 
---update: Update bank
+--update / update: Update bank
     [MANDATORY]
     --bank=xx / release: name of the bank to update
