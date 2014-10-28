@@ -9,3 +9,5 @@ Command line option / option name: description
 --update / update: Update bank
     [MANDATORY]
     --bank=xx / release: name of the bank to update
+    [OPTIONAL]
+    --publish / publish: after update set as *current* version
