@@ -1,5 +1,6 @@
 Command line option / option name: description
 
+```
 --config / config: global.properties file path
 
 --status / status: list of banks with published release
@@ -11,3 +12,4 @@ Command line option / option name: description
     --bank=xx / release: name of the bank to update
     [OPTIONAL]
     --publish / publish: after update set as *current* version
+```
