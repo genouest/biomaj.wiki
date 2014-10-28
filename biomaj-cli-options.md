@@ -12,6 +12,7 @@ Command line option / option name: description
     --bank=xx / bank: name of the bank to update
     [OPTIONAL]
     --publish / publish: after update set as *current* version
+    --fromscratch / fromscratch: force a new update cycle, even if release is identical, release will be incremented like (myrel_1)
 
 --publish / publish: Publish bank as current release to use
     [MANDATORY]
