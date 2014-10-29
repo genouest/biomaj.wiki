@@ -1,28 +1,38 @@
-Command line option / option name: description
+# Command line option
+
+## description
 
 ```
---config / config: global.properties file path
+--config: global.properties file path
 
---status / status: list of banks with published release
+--status: list of banks with published release
     [OPTIONAL]
-    --bank=xx / bank: Get status details of bank
+    --bank xx / bank: Get status details of bank
 
---update / update: Update bank
+--update: Update bank
     [MANDATORY]
-    --bank=xx / bank: name of the bank to update
+    --bank xx: name of the bank to update
     [OPTIONAL]
-    --publish / publish: after update set as *current* version
-    --fromscratch / fromscratch: force a new update cycle, even if release is identical, release will be incremented like (myrel_1)
-
+    --publish: after update set as *current* version
+    --fromscratch: force a new update cycle, even if release is identical, release will be 
+incremented like (myrel_1)
+    --stop-before xx: stop update cycle before the start of step xx
+    --stop-after xx: stop update cycle after step xx has completed
+    --from xx --release yy: Force an re-update cycle for bank release *yy* (in production directories), skipping steps up to *xx*
 --publish / publish: Publish bank as current release to use
     [MANDATORY]
-    --bank=xx / bank: name of the bank to update
-    --release=xx / release: release of the bank to publish
+    --bank xx: name of the bank to update
+    --release xx: release of the bank to publish
 
---remove / remove: Remove bank release (files and database)
+--remove: Remove bank release (files and database)
     [MANDATORY]
-    --bank=xx / bank: name of the bank to update
-    --release=xx / release: release of the bank to remove
+    --bank xx: name of the bank to update
+    --release xx: release of the bank to remove
 
     Release must not be the *current* version. If this is the case, publish a new release before.
 ```
+
+
+## Update workflow steps
+
+ init, check, depends, preprocess, release, download, postprocess, publish, over
