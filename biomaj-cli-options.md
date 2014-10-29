@@ -14,8 +14,7 @@
     --bank xx: name of the bank to update
     [OPTIONAL]
     --publish: after update set as *current* version
-    --fromscratch: force a new update cycle, even if release is identical, release will be 
-incremented like (myrel_1)
+    --fromscratch: force a new update cycle, even if release is identical, release will be incremented like (myrel_1)
     --stop-before xx: stop update cycle before the start of step xx
     --stop-after xx: stop update cycle after step xx has completed
     --from-task xx --release yy: Force an re-update cycle for bank release *yy* or from current cycle (in production directories), skipping steps up to *xx*
