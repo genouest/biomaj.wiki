@@ -7,3 +7,5 @@ Welcome to the biomaj wiki!
 [[Update workflow]]
 
 [[Sessions and production directories]]
+
+[[Pre and Post processes]]
