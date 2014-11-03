@@ -19,7 +19,7 @@ By default, 2 threads are defined for parallel execution.
     META2=PROC3
     META3=PROC4,PROC5
 
-## Preprocesses
+## Preprocesses and Removeprocesses
 
 Preproccesses and removeprocesses are identical except there is no BLOCK.
 META processes are defined via db.pre.process and db.remove.process properties
