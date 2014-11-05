@@ -9,6 +9,8 @@
     [OPTIONAL]
     --bank xx / bank: Get status details of bank
 
+--log DEBUG|INFO|WARN|ERR  [OPTIONAL]: set log level in logs for this run, default is set in global.properties file
+
 --update: Update bank
     [MANDATORY]
     --bank xx: name of the bank to update
