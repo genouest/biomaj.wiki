@@ -1,5 +1,7 @@
 Welcome to the biomaj wiki!
 
+[[Migration from biomaj2]]
+
 [[Configuration]]
 
 [[biomaj-cli options]]
