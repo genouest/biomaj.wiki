@@ -33,20 +33,6 @@ mail.smtp.host=
 mail.admin=
 mail.from=
 
-
-#---------------------
-# PROTOCOL
-#-------------------
-#possible values : ftp, http, rsync, local
-port=21
-username=anonymous
-password=anonymous@nowhere.com
-
-
-
-#access user for production directories
-production.directory.chmod=775
-
 #Number of thread during the processes management
 bank.num.threads=4
 
@@ -94,6 +80,19 @@ do.link.copy=true
 #Needed if data sources are contains in an archive
 log.files=true
 local.files.excluded=\\.panfs.*
+
+#---------------------
+# PROTOCOL
+#-------------------
+#possible values : ftp, http, rsync, local
+port=21
+username=anonymous
+password=anonymous@nowhere.com
+
+#access user for production directories
+production.directory.chmod=775
+
+
 ```
 # Bank configuration
 
