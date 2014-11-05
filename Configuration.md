@@ -103,3 +103,26 @@ production.directory.chmod=775
 
 Each bank owns its configuration file. It must be named **bank_name**.properties and located in *conf.dir*.
 The bank configuration file can override any global configuration expect above mandatory parameters.
+
+```
+# ftp, http, local
+protocol=ftp
+# for non local
+# server=
+server=ftp.ncbi.nih.gov
+remote.dir=/blast/db/FASTA/
+
+release.file=
+release.regexp=
+release.file.compressed=
+
+# No leading slash
+remote.files=^alu.*\.gz$
+
+# No leading slash
+local.files=^alu\.(a|n).*
+
+
+#Uncomment if you don't want to extract the data files.
+#no.extract=true
+```
