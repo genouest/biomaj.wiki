@@ -50,6 +50,7 @@ The following env variables are available in executed scripts
         #DEPRECATED remotefiles: regular expression for downloaded files
         mailadmin: administration mail
         mailsmtp: smtp server for sending mail
+        localrelease: directory of the release in dirversion
         remoterelease: version number (available only for post­processes)
         removedrelease: removed version number (available only for remove processes)
         ...source: in case of virtual bank, path to the dependant bank (genbanksource if 
