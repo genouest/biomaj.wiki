@@ -19,14 +19,15 @@ data.dir=/var/lib/biomaj
 db.url=mongodb://localhost:27017
 db.name=biomaj
 
-#The historic log file is generated in log/
-#define level information for output : DEBUG,INFO,WARN,ERR
-historic.logfile.level=DEBUG
 ```
 
 ## Optional parameters
 
 ```
+
+#The historic log file is generated in log/
+#define level information for output : DEBUG,INFO,WARN,ERR
+historic.logfile.level=DEBUG
 
 #----------------
 # Mail Configuration
