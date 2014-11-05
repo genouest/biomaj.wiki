@@ -105,6 +105,10 @@ Each bank owns its configuration file. It must be named **bank_name**.properties
 The bank configuration file can override any global configuration expect above mandatory parameters.
 
 ```
+# Bank dependencies : depends=bankA,bankB
+# dependent bank may themselves depend on other banks
+depends=
+
 # ftp, http, local
 protocol=ftp
 # for non local
