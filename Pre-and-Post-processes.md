@@ -19,6 +19,17 @@ By default, 2 threads are defined for parallel execution.
     META2=PROC3
     META3=PROC4,PROC5
 
+    PROC0.name=test0
+    PROC0.desc=sample test
+    PROC0.cluster=false
+    PROC0.type=test
+    # Command to execute, in process.dir or path
+    PROC0.exe=echo
+    # Arguments
+    PROC0.args=test $datadir
+    # Expand shell variables (default true)
+    PROC0.expand=true
+
 ## Preprocesses and Removeprocesses
 
 Preproccesses and removeprocesses are identical except there is no BLOCK.
