@@ -25,7 +25,10 @@
     --bank xx: name of the bank to update
     --release xx: release of the bank to publish
 
---remove: Remove bank release (files and database)
+--remove-all: Remove all bank releases and database records
+    [MANDATORY]
+    --bank xx: name of the bank to update
+--remove: Remove bank release (files and database release)
     [MANDATORY]
     --bank xx: name of the bank to update
     --release xx: release of the bank to remove
