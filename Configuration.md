@@ -110,9 +110,10 @@ depends=
 
 # ftp, http, local, multi
 protocol=ftp
-# for non local
+# for non local remote server
 # server=
 server=ftp.ncbi.nih.gov
+# base url to search in
 remote.dir=/blast/db/FASTA/
 
 release.file=
@@ -122,6 +123,7 @@ release.file.compressed=
 # No leading slash
 remote.files=^alu.*\.gz$
 
+# regexp to copy from downloaded files to production directory
 # No leading slash
 local.files=^alu\.(a|n).*
 
