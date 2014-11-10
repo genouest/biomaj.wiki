@@ -164,6 +164,8 @@ remote.file.0.path = /musmusculus/chr1/chr1.fa
 remote.file.1.protocol = directhttp
 remote.file.1.server = ftp2.fr.debian.org
 remote.file.1.path = debian/README.html
+# optional, save file under specified name/path
+remote.file.1.name = debian/README.html
 remote.file.1.method =  GET
 remote.file.1.params.keys = key1,key2
 remote.file.1.params.key1 = value1
@@ -176,6 +178,8 @@ remote.file.1.params.key2 = value2
 remote.file.1.protocol = directhttp
 remote.file.1.server = ftp2.fr.debian.org
 remote.file.1.path = debian/README.html
+# optional, save file under specified name/path
+remote.file.1.name = debian/README.html
 remote.file.1.method =  POST
 remote.file.1.params.keys = key1,key2
 remote.file.1.params.key1 = value1
