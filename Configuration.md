@@ -155,6 +155,8 @@ release.remote.dir=
 It is possible to defined directly some URLS, and to define multiple ones.
 Direct HTTP and FTP may cause a redownload at each update because last modification date may not been retreived.
 
+remote.file.x.protocol and remote.file.x.server are optional, if not set protocal and server properties are used.
+
 ```
 protocol = multi
 => ftp://ftp.ncbi.org//musmusculus/chr1/chr1.fa
