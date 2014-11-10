@@ -153,7 +153,7 @@ release.remote.dir=
 ## Multiple files and direct download
 
 It is possible to defined directly some URLS, and to define multiple ones.
-Direct HTTP and FTP may cause a redownload at each update because last modification date may not been retreived.
+Direct HTTP and FTP may cause a complete redownload at each update because last modification date may not been retreived from remote server.
 
 remote.file.x.protocol and remote.file.x.server are optional, if not set protocal and server properties are used.
 
