@@ -89,7 +89,6 @@ local.files.excluded=\\.panfs.*
 #---------------------
 # PROTOCOL
 #-------------------
-#possible values : ftp, http, rsync, local
 port=21
 username=anonymous
 password=anonymous@nowhere.com
@@ -109,7 +108,7 @@ The bank configuration file can override any global configuration expect above m
 # dependent bank may themselves depend on other banks
 depends=
 
-# ftp, http, local
+# ftp, http, local, multi
 protocol=ftp
 # for non local
 # server=
