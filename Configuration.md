@@ -130,3 +130,55 @@ local.files=^alu\.(a|n).*
 #Uncomment if you don't want to extract the data files.
 #no.extract=true
 ```
+
+
+## Release file properties
+
+To extract release from a remote server
+
+```
+# File path to release, optionally with regular expression to find file. If regexp is set and release.regexp is not set, extract release from expression in file name
+release.file=
+# if file is not a regexp, extract release from regexp in downloaded file
+release.regexp=
+# DEPRECATED release.file.compressed=
+
+[optional, will use by default protocol, server, remote.dir]
+release.protocol=
+release.server=
+release.remote.dir=
+```
+
+## Multiple files and direct download
+
+It is possible to defined directly some URLS, and to define multiple ones.
+Direct HTTP and FTP may cause a redownload at each update because last modification date may not been retreived.
+
+```
+protocol = multi
+=> ftp://ftp.ncbi.org//musmusculus/chr1/chr1.fa
+remote.file.0.protocol = directftp
+remote.file.0.server = ftp.ncbi.org
+remote.file.0.path = /musmusculus/chr1/chr1.fa
+
+=> http://ftp2.fr.debian.org/debian/README.html?key1=value&key2=value2
+remote.file.1.protocol = directhttp
+remote.file.1.server = ftp2.fr.debian.org
+remote.file.1.path = debian/README.html
+remote.file.1.method =  GET
+remote.file.1.params.keys = key1,key2
+remote.file.1.params.key1 = value1
+remote.file.1.params.key2 = value2
+
+=> http://ftp2.fr.debian.org/debian/README.html
+    #POST PARAMS:
+        key1=value
+        key2=value2
+remote.file.1.protocol = directhttp
+remote.file.1.server = ftp2.fr.debian.org
+remote.file.1.path = debian/README.html
+remote.file.1.method =  POST
+remote.file.1.params.keys = key1,key2
+remote.file.1.params.key1 = value1
+remote.file.1.params.key2 = value2
+```
