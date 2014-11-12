@@ -28,6 +28,8 @@
 --remove-all: Remove all bank releases and database records
     [MANDATORY]
     --bank xx: name of the bank to update
+    [OPTIONAL]
+    --force: remove freezed releases
 --remove: Remove bank release (files and database release)
     [MANDATORY]
     --bank xx: name of the bank to update
