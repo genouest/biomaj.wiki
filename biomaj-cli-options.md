@@ -33,6 +33,8 @@
     --bank xx: name of the bank to update
     --release xx: release of the bank to remove
 
+    Release must not be the *current* version. If this is the case, publish a new release before.
+
 --freeze: Freeze bank release (cannot be removed)
     [MANDATORY]
     --bank xx: name of the bank to update
@@ -43,7 +45,6 @@
     --bank xx: name of the bank to update
     --release xx: release of the bank to remove
 
-    Release must not be the *current* version. If this is the case, publish a new release before.
 ```
 
 
