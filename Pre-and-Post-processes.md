@@ -55,3 +55,24 @@ The following env variables are available in executed scripts
         removedrelease: removed version number (available only for remove processes)
         ...source: in case of virtual bank, path to the dependant bank (genbanksource if 
         depends on genbank)
+
+# Metadata
+
+Process can add metadata to the current release by write special lines to stdout.
+This can add format, tags and files as additional information to the bank.
+
+Syntax:
+
+  ##BIOMAJ#*format*#*list_of_key_value_tags*#*list_of_files*
+
+Lists are separated by a comma. Path must be relative to the release root directory.
+
+```
+echo "##BIOMAJ#blast#organism:hg19,chr:chr1#blast/chr1/chr1db"
+echo "##BIOMAJ#blast#organism:hg19,chr:chr2#blast/chr2/chr2db"
+
+echo "any text"
+
+echo "##BIOMAJ#fasta#organism:hg19#fasta/chr1.fa,fasta/chr2.fa"
+
+```
