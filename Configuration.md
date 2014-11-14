@@ -113,6 +113,8 @@ protocol=ftp
 # for non local remote server
 # server=
 server=ftp.ncbi.nih.gov
+# Optional, credentials access to server, format= user:password
+server.credentials=
 # base url to search in
 remote.dir=/blast/db/FASTA/
 
@@ -155,7 +157,7 @@ release.remote.dir=
 It is possible to defined directly some URLS, and to define multiple ones.
 Direct HTTP and FTP may cause a complete redownload at each update because last modification date may not been retreived from remote server.
 
-remote.file.x.protocol and remote.file.x.server are optional, if not set protocal and server properties are used.
+remote.file.x.protocol, remote.file.x.server, remote.file.x.credentials are optional, if not set protocol, credentials and server properties are used.
 
 ```
 protocol = multi
@@ -181,6 +183,8 @@ remote.file.1.params.key2 = value2
         key2=value2
 remote.file.1.protocol = directhttp
 remote.file.1.server = ftp2.fr.debian.org
+# optional
+remote.file.1.credentials = anonymous:password
 remote.file.1.path = debian/README.html
 # optional, save file under specified name/path
 remote.file.1.name = debian/README.html
