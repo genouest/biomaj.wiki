@@ -63,16 +63,16 @@ This can add format, tags and files as additional information to the bank.
 
 Syntax:
 
-  ##BIOMAJ#*format*#*list_of_key_value_tags*#*list_of_files*
+  ##BIOMAJ#*format*#*list_of_types*#*list_of_key_value_tags*#*list_of_files*
 
 Lists are separated by a comma. Path must be relative to the release root directory.
 
 ```
-echo "##BIOMAJ#blast#organism:hg19,chr:chr1#blast/chr1/chr1db"
-echo "##BIOMAJ#blast#organism:hg19,chr:chr2#blast/chr2/chr2db"
+echo "##BIOMAJ#blast#nucleic#organism:hg19,chr:chr1#blast/chr1/chr1db"
+echo "##BIOMAJ#blast#nucleic#organism:hg19,chr:chr2#blast/chr2/chr2db"
 
 echo "any text"
 
-echo "##BIOMAJ#fasta#organism:hg19#fasta/chr1.fa,fasta/chr2.fa"
+echo "##BIOMAJ#fasta#proteic#organism:hg19#fasta/chr1.fa,fasta/chr2.fa"
 
 ```
