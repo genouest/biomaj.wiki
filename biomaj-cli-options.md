@@ -47,6 +47,11 @@
     --bank xx: name of the bank to update
     --release xx: release of the bank to remove
 
+--search: basic search in bank production releases, return list of banks
+   --formats xx,yy : list of comma separated format
+  AND/OR
+   --types xx,yy : list of comma separated type
+
 ```
 
 
