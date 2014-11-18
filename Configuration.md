@@ -31,7 +31,7 @@ use_elastic=1
 elastic_nodes=localhost
 elastic_index=biomaj
 #Get directory stats (can be time consuming depending on number of files etc...)
-data.dir.stats=1
+data.stats=1
 
 #The historic log file is generated in log/
 #define level information for output : DEBUG,INFO,WARN,ERR
