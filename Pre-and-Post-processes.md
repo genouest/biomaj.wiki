@@ -29,6 +29,13 @@ By default, 2 threads are defined for parallel execution.
     PROC0.args=test $datadir
     # Expand shell variables (default true)
     PROC0.expand=true
+    #[OPTIONAL]
+    # if those properties are set, commands ##BIOMAJ#...
+    # will use the values given below for format/types/tags to allow the use of generic scripts, only
+    # specifying the list of files generated (or only format with files,...)
+    PROC0.format=blast
+    PROC0.types=nucleic
+    PROC0.tags=chr:chr1,organism:hg19
 
 ## Preprocesses and Removeprocesses
 
