@@ -52,6 +52,13 @@
   AND/OR
    --types xx,yy : list of comma separated type
 
+--show: Show bank files per format
+  [MANDATORY]
+  --bank xx: name of the bank to show
+  [OPTIONAL]
+  --release xx: release of the bank to show
+  
+
 ```
 
 
