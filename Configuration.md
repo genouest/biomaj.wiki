@@ -4,6 +4,7 @@ The main configuration, shared by all banks, is in the *global.properties* file.
 
 From API, file can be specified with BiomajConfig.load_config(path_to_config)
 
+
 ## Mandatory parameters
 
 ```
@@ -111,6 +112,7 @@ production.directory.chmod=775
 Each bank owns its configuration file. It must be named **bank_name**.properties and located in *conf.dir*.
 The bank configuration file can override any global configuration expect above mandatory parameters.
 
+The update process takes into account the loast modified date of the bank config file. If file is updated, the whole process is restarted.
 ```
 # Bank dependencies : depends=bankA,bankB
 # dependent bank may themselves depend on other banks
