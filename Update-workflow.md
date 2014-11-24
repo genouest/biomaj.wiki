@@ -32,3 +32,7 @@ if release could be extracted:
       if failure occured in download
         update
 ```
+
+Once release is determined, files are downloaded in offline directory and optionally uncompressed.
+Then local files regular expression is matched against files in offline directory.
+All files matching regular expression are copied to the release directroy in a subdirectroy named *flat*
