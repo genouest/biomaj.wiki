@@ -25,6 +25,10 @@ db.name=biomaj
 ## Optional parameters
 
 ```
+# Allow LDAP authentication
+use_ldap=0
+ldap.host=localhost
+ldap.port=389
 
 #Use ElasticSearch for index/search capabilities
 use_elastic=1
