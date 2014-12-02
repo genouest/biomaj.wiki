@@ -29,6 +29,7 @@ db.name=biomaj
 use_ldap=0
 ldap.host=localhost
 ldap.port=389
+ldap.dn=dc=example,dc=org
 
 #Use ElasticSearch for index/search capabilities
 use_elastic=1
