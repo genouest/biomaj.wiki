@@ -83,5 +83,6 @@ An update workflow is made on the following steps
     Clean old sessions (not linked to a production directory)
 
   over
+
     Remove lock, save session etc..
   
