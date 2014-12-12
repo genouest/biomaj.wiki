@@ -118,6 +118,14 @@ Each bank owns its configuration file. It must be named **bank_name**.properties
 The bank configuration file can override any global configuration expect above mandatory parameters.
 
 The update process takes into account the loast modified date of the bank config file. If file is updated, the whole process is restarted.
+
+It is possible to define *variables* and reuse them in the property file, example:
+
+    myvar=myvalue
+    mysupervar=%(myvar)s/additional_value
+    # properties can be called with the syntax  %(property_name)s
+
+
 ```
 # Bank dependencies : depends=bankA,bankB
 # dependent bank may themselves depend on other banks
