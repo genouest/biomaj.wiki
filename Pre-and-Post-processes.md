@@ -36,6 +36,10 @@ By default, 2 threads are defined for parallel execution.
     PROC0.format=blast
     PROC0.types=nucleic
     PROC0.tags=chr:chr1,organism:hg19
+    # If files is set, then the post-process does not have to print generated files on STDOUT (but can)
+    # in this case, the list of files will be extracted from this list with above format/types/tags
+    PROC0.files=dir1/file1,dir1.file2
+
 
 ## Preprocesses and Removeprocesses
 
