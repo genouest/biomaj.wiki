@@ -76,7 +76,7 @@ Syntax:
 
   ##BIOMAJ#*format*#*list_of_types*#*list_of_key_value_tags*#*list_of_files*
 
-Lists are separated by a comma. Path must be relative to the release root directory.
+Lists are separated by a comma. Path sould be relative to the release root directory. However, path itself is not used by BioMAJ but is only a value indexed and returned by BioMAJ. So files can be full path to an other directory, relative path or any name.
 
 ```
 echo "##BIOMAJ#blast#nucleic#organism:hg19,chr:chr1#blast/chr1/chr1db"
