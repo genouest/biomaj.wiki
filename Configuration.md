@@ -16,6 +16,8 @@ process.dir=/usr/share/biomaj/conf/process
 #If your data is not stored under one directory hirearchy
 #you can override this value in the database properties file.
 data.dir=/var/lib/biomaj
+# Optional, lock file directory, defaults to data.dir
+lock.dir=/var/lib/biomaj/lock
 
 db.url=mongodb://localhost:27017
 db.name=biomaj
