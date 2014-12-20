@@ -55,7 +55,8 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
    --formats xx,yy : list of comma separated format
   AND/OR
    --types xx,yy : list of comma separated type
-
+  OR
+   --query "sometext or chr:chr1" : Lucene query syntax to query index
 --show: Show bank files per format
   [MANDATORY]
   --bank xx: name of the bank to show
