@@ -1,5 +1,8 @@
 # Command line option
 
+
+global.properties file is mandatory. If not specified, 'global.properties' will be searched in current directory or at BIOMAJ_CONF environment variable path (export BIOMAJ_CONF=/xx/yy/global.properties)
+
 ## description
 
 ```
