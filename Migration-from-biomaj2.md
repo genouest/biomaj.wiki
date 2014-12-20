@@ -1,7 +1,8 @@
 Some properties have been changed or deprecated.
 
-See process env variables for deprecared variables.
+See process env variables for deprecated variables.
 
 Global and bank properties:
 
+* bank property files and global.properties must start with [GENERAL] section name.
 * regexp have single backslash instead of double backslash
