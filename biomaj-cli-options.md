@@ -8,6 +8,10 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
 ```
 --config: global.properties file path
 
+--check: Checks bank configuration
+     [MANDATORY]
+     --bank xx: bank name to check
+
 --status: list of banks with published release
     [OPTIONAL]
     --bank xx / bank: Get status details of bank
