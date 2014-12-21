@@ -129,6 +129,19 @@ It is possible to define *variables* and reuse them in the property file, exampl
 
 
 ```
+db.fullname="my bank simple description"
+# Should be the same than file name mybankname.properties
+db.name=mybankname
+# Information on the type(s) of the bank, comma separated
+db.type=nucleic,protein
+
+# Directory to use for download, must be relative to data.dir and must not start with a /
+offline.dir.name=offline/mybankname_tmp
+# Directory, relative to data.dir where bank release will be stored, must not start with a /
+dir.version=test/mybankname
+
+
+
 # Bank dependencies : depends=bankA,bankB
 # dependent bank may themselves depend on other banks
 depends=
