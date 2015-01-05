@@ -38,6 +38,11 @@ use_elastic=1
 #Comma separated list of elasticsearch nodes  host1,host2:port2
 elastic_nodes=localhost
 elastic_index=biomaj
+
+# Background processing with Celery configuration (for biomaj watcher)
+celery.queue=biomaj
+celery.broker=mongodb://localhost:27017/biomaj_celery
+
 #Get directory stats (can be time consuming depending on number of files etc...)
 data.stats=1
 
