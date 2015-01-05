@@ -34,6 +34,7 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
     --release xx: release of the bank to publish
 
 --remove-all: Remove all bank releases and database records
+    Remove processes are not executed, this deletes directly database and files content.
     [MANDATORY]
     --bank xx: name of the bank to update
     [OPTIONAL]
