@@ -23,6 +23,7 @@ By default, 2 threads are defined for parallel execution.
     PROC0.desc=sample test
     # Execute locally or on DRMAA compliant cluster
     # Warning: if set to true, DRMAA_LIBRARY_PATH must be in set when executing biomaj
+    # For example: export DRMAA_LIBRARY_PATH=/data1/sge/lib/lx24-amd64/libdrmaa.so
     PROC0.cluster=false
     PROC0.type=test
     # Command to execute, in process.dir or path
