@@ -1,5 +1,7 @@
 Welcome to the biomaj wiki!
 
+[[About]]
+
 [[Migration from biomaj2]]
 
 [[Configuration]]
