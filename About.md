@@ -7,5 +7,5 @@
  * Freeze some releases
 * Apply pre and post process on downloaded data
 * Can execute processes on DRMAA compliant cluster
-* Search in available formats/types
-* REST API
+* Search in available formats/types/tags/files
+* Integrates with biomaj-watcher for GUI/log access/cron...
