@@ -21,6 +21,8 @@ By default, 2 threads are defined for parallel execution.
 
     PROC0.name=test0
     PROC0.desc=sample test
+    # Execute locally or on DRMAA compliant cluster
+    # Warning: if set to true, DRMAA_LIBRARY_PATH must be in set when executing biomaj
     PROC0.cluster=false
     PROC0.type=test
     # Command to execute, in process.dir or path
@@ -30,6 +32,8 @@ By default, 2 threads are defined for parallel execution.
     # Expand shell variables (default true)
     PROC0.expand=true
     #[OPTIONAL]
+    # If cluster is true, native DRMAA options (queue etc..)
+    PROC0.native = -q myqueue
     # if those properties are set, commands ##BIOMAJ#...
     # will use the values given below for format/types/tags to allow the use of generic scripts, only
     # specifying the list of files generated (or only format with files,...)
