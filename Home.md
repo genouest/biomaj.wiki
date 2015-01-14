@@ -2,6 +2,8 @@
 
 BioMAJ (BIOlogie Mise A Jour) is a workflow engine dedicated to data synchronization and processing. The Software automates the update cycle and the supervision of the locally mirrored databank repository.
 
+Previous release web site (download, doc, ...): http://biomaj.genouest.org/
+
 [[About]]
 
 [[Migration from biomaj2]]
