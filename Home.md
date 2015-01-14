@@ -1,4 +1,6 @@
-Welcome to the biomaj wiki!
+# BioMAJ
+
+BioMAJ (BIOlogie Mise A Jour) is a workflow engine dedicated to data synchronization and processing. The Software automates the update cycle and the supervision of the locally mirrored databank repository.
 
 [[About]]
 
