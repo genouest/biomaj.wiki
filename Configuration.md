@@ -155,6 +155,11 @@ dir.version=test/mybankname
 # dependent bank may themselves depend on other banks
 depends=
 
+
+# Optional: If depends is set, optionally specify to use the release of a dependent bank
+# eg ref.release=bankA  , new bank will have same release than latest bankA
+ref.release
+
 # ftp, http, local, multi
 protocol=ftp
 # for non local remote server
