@@ -98,6 +98,8 @@ visibility.default=public
 
 ## Deprecated options
 
+db.source => depends
+
 ```
 #Link copy property
 do.link.copy=true
