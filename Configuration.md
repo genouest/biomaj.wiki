@@ -170,6 +170,7 @@ release.regexp=
 release.file.compressed=
 
 # No leading slash
+# Can use **/* to download all files and directories
 remote.files=^alu.*\.gz$
 
 # regexp to copy from downloaded files to production directory
