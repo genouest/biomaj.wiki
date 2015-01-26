@@ -154,11 +154,13 @@ dir.version=test/mybankname
 # Bank dependencies : depends=bankA,bankB
 # dependent bank may themselves depend on other banks
 depends=
-
+# Optional
+#bankA.files.move=**/*
+#bankB.files.move=flat/file1 flat/file2
 
 # Optional: If depends is set, optionally specify to use the release of a dependent bank
 # eg ref.release=bankA  , new bank will have same release than latest bankA
-ref.release
+ref.release=
 
 # ftp, http, local, multi
 protocol=ftp
