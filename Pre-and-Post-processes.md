@@ -1,5 +1,7 @@
 # Processes
 
+Processes can executed locally, via DRMAA on a cluster, or locally in a Docker container.
+
 ## Postprocesses
 
 Post processes are defined in conf via BLOCKS property.
