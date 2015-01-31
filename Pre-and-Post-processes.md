@@ -25,6 +25,15 @@ By default, 2 threads are defined for parallel execution.
     # Warning: if set to true, DRMAA_LIBRARY_PATH must be in set when executing biomaj
     # For example: export DRMAA_LIBRARY_PATH=/data1/sge/lib/lx24-amd64/libdrmaa.so
     PROC0.cluster=false
+
+    # Execute process in a Docker container
+    # BioMAJ env variables are sent to container, workdir is set to the current bank release directory
+    # A shared directory is added on data.dir property (same value)
+    # This is exclusive with cluster option.
+    # Execution includes a Docker pull of the image
+    # User executing must be able to sudo Docker (if set in global conf) or execute Docker
+    #PROC0.docker=centos
+
     PROC0.type=test
     # Command to execute, in process.dir or path
     PROC0.exe=echo
