@@ -26,11 +26,11 @@ db.name=biomaj
 
 ## Optional parameters
 
-# Use sudo for Docker, default is 1 (else 0)
+```
+#Use sudo for Docker, default is 1 (else 0)
 docker.sudo=1
 
-```
-# Allow LDAP authentication
+#Allow LDAP authentication
 use_ldap=0
 ldap.host=localhost
 ldap.port=389
