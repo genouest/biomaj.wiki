@@ -22,11 +22,17 @@ lock.dir=/var/lib/biomaj/lock
 db.url=mongodb://localhost:27017
 db.name=biomaj
 
+
 ```
 
 ## Optional parameters
 
 ```
+
+# List of user admin (linux user id, comma separated)
+# biomaj >= 3.0.1
+admin=
+
 #Use sudo for Docker, default is 1 (else 0)
 docker.sudo=1
 
