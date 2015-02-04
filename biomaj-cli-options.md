@@ -8,6 +8,10 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
 ```
 --config: global.properties file path
 
+--owner yy: Change owner fo the bank (user id), biomaj >= 3.0.1
+    [MANDATORY]
+    --bank xx: name of the bank
+
 --check: Checks bank configuration
      [MANDATORY]
      --bank xx: bank name to check
