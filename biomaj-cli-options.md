@@ -8,12 +8,6 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
 ```
 --config: global.properties file path
 
---owner yy: Change owner fo the bank (user id), biomaj >= 3.0.1
-    [MANDATORY]
-    --bank xx: name of the bank
---change-dbname yy: Change name of the bank to this new name, biomaj >= 3.0.1
-    [MANDATORY]
-    --bank xx: current name of the bank
 --check: Checks bank configuration
      [MANDATORY]
      --bank xx: bank name to check
@@ -34,19 +28,23 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
     --stop-after xx: stop update cycle after step xx has completed
     --from-task xx --release yy: Force an re-update cycle for bank release *yy* or from current cycle (in production directories), skipping steps up to *xx*
     --process xx: linked to from-task, optionally specify a block, meta or process name to start from
+
 --publish : Publish bank as current release to use
     [MANDATORY]
     --bank xx: name of the bank to update
     --release xx: release of the bank to publish
+
 --unpublish: Unpublish bank (remove current)
     [MANDATORY]
     --bank xx: name of the bank to update
+
 --remove-all: Remove all bank releases and database records
     Remove processes are not executed, this deletes directly database and files content.
     [MANDATORY]
     --bank xx: name of the bank to update
     [OPTIONAL]
     --force: remove freezed releases
+
 --remove: Remove bank release (files and database release)
     [MANDATORY]
     --bank xx: name of the bank to update
@@ -75,7 +73,18 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
   --bank xx: name of the bank to show
   [OPTIONAL]
   --release xx: release of the bank to show
-  
+
+--owner yy: Change owner fo the bank (user id), biomaj >= 3.0.1
+    [MANDATORY]
+    --bank xx: name of the bank
+
+--change-dbname yy: Change name of the bank to this new name, biomaj >= 3.0.1
+    [MANDATORY]
+    --bank xx: current name of the bank
+
+--move-production-directories yy: Change bank production directories location to this new path, path must exists, biomaj >= 3.0.1
+    [MANDATORY]
+    --bank xx: current name of the bank  
 
 ```
 
