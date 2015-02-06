@@ -178,7 +178,7 @@ protocol=ftp
 server=ftp.ncbi.nih.gov
 # Optional, credentials access to server, format= user:password
 server.credentials=
-# base url to search in
+# base url to search in, must start and end with a /
 remote.dir=/blast/db/FASTA/
 
 release.file=
