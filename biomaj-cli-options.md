@@ -84,7 +84,11 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
 
 --move-production-directories yy: Change bank production directories location to this new path, path must exists, biomaj >= 3.0.1
     [MANDATORY]
-    --bank xx: current name of the bank  
+    --bank xx: current name of the bank
+
+--visibility public|private: change visibility public/private of a bank
+    [MANDATORY]
+    --bank xx: name of the bank
 
 ```
 
