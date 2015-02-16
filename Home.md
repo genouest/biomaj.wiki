@@ -6,7 +6,7 @@ Previous release web site (download, doc, ...): http://biomaj.genouest.org/
 
 [[About]]
 
-[[Migration from biomaj2]]
+[[Migration from biomaj]]
 
 [[Configuration]]
 
