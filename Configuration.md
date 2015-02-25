@@ -18,6 +18,7 @@ process.dir=/usr/share/biomaj/conf/process
 data.dir=/var/lib/biomaj
 # Optional, lock file directory, defaults to data.dir
 lock.dir=/var/lib/biomaj/lock
+cache.dir=/var/cache/biomaj
 
 db.url=mongodb://localhost:27017
 db.name=biomaj
