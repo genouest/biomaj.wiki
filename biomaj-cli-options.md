@@ -90,6 +90,8 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
     [MANDATORY]
     --bank xx: name of the bank
 
+--maintenance on/off/status: (un)set biomaj in maintenance mode to prevent updates/removal
+
 ```
 
 
