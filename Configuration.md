@@ -49,6 +49,9 @@ use_elastic=1
 elastic_nodes=localhost
 elastic_index=biomaj
 
+# Auto publish on updates (do not need publish flag, can be overriden in bank property file)
+auto_publish=0
+
 # Background processing with Celery configuration (for biomaj watcher)
 celery.queue=biomaj
 celery.broker=mongodb://localhost:27017/biomaj_celery
