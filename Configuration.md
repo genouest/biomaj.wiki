@@ -191,7 +191,7 @@ release.file.compressed=
 
 # No leading slash
 # Can use **/* to download all files and directories
-# From version >= 3.0.4, remote.files can include groups to save file without directory structure, or partial directories only, examples:
+# From version >= 3.0.4, for ftp and http protocols, remote.files can include groups to save file without directory structure, or partial directories only, examples:
 # remote.files = genomes/fasta/.*\.gz => save files in offline directory, keeping remote structure offlinedir/genomes/fasta/
 # remote.files = genomes/fasta/(.*\.gz) => save files in offline directory offlinedir/
 # remote.files = genomes/(fasta)/(.*\.gz) => save files in offline directory offlinedir/fasta
