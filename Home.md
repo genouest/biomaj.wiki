@@ -17,3 +17,7 @@ Previous release web site (download, doc, ...): http://biomaj.genouest.org/
 [[Sessions and production directories]]
 
 [[Pre and Post processes]]
+
+## Support
+
+https://groups.google.com/forum/?hl=fr#!forum/biomaj
