@@ -82,6 +82,8 @@ The following env variables are available in executed scripts
         removedrelease: removed version number (available only for remove processes)
         ...source: in case of virtual bank, path to the dependant bank (genbanksource if 
         depends on genbank)
+        logdir: directory of logs for bank session  # biomaj >= 3.0.6
+        logfile: log file for bank session # biomaj >= 3.0.6
 
 # Metadata
 
