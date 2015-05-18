@@ -28,6 +28,7 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
     --stop-after xx: stop update cycle after step xx has completed
     --from-task xx --release yy: Force an re-update cycle for bank release *yy* or from current cycle (in production directories), skipping steps up to *xx*
     --process xx: linked to from-task, optionally specify a block, meta or process name to start from
+    --release xx: release to update
 
 --publish : Publish bank as current release to use
     [MANDATORY]
