@@ -46,6 +46,10 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
     [OPTIONAL]
     --force: remove freezed releases
 
+--remove-pending: Remove pending releases (Biomaj >= 3.0.6)
+    [MANDATORY]
+    --bank xx: name of the bank to update
+
 --remove: Remove bank release (files and database release)
     [MANDATORY]
     --bank xx: name of the bank to update
