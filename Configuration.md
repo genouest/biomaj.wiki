@@ -13,7 +13,7 @@ conf.dir=/etc/biomaj/db_properties
 log.dir=/var/log/biomaj
 process.dir=/usr/share/biomaj/conf/process
 #The root directory where all databases are stored.
-#If your data is not stored under one directory hirearchy
+#If your data is not stored under one directory hierarchy
 #you can override this value in the database properties file.
 data.dir=/var/lib/biomaj
 # Optional, lock file directory, defaults to data.dir
