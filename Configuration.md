@@ -97,19 +97,11 @@ visibility.default=public
 # biomaj >= 3.0.7
 #proxy=myproxyhost:1080
 #proxy=myproxyhost
+# Set proxy authentication if any, else keep commented
+#proxy_auth=user:password
 
 ```
 
-## Not yet implemented options
-
-```
-#---------------------
-#Proxy authentification
-#---------------------
-#proxyUser=
-#proxyPassword=
-
-```
 
 ## Deprecated options
 
