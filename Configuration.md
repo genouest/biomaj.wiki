@@ -93,6 +93,10 @@ http.group.file.size=3
 # Bank default access
 visibility.default=public
 
+# Proxy, optional proxy (see format at http://curl.haxx.se/libcurl/c/CURLOPT_PROXY.html)
+# biomaj >= 3.0.7
+#proxy=myproxyhost:1080
+#proxy=myproxyhost
 
 ```
 
@@ -102,8 +106,6 @@ visibility.default=public
 #---------------------
 #Proxy authentification
 #---------------------
-#proxyHost=
-#proxyPort=
 #proxyUser=
 #proxyPassword=
 
