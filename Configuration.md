@@ -94,6 +94,7 @@ http.group.file.size=3
 visibility.default=public
 
 # Proxy, optional proxy (see format at http://curl.haxx.se/libcurl/c/CURLOPT_PROXY.html)
+# Does not work for FTP as library maps FTP to HTTP and HTTP format will differ with proxies.
 # biomaj >= 3.0.7
 #proxy=myproxyhost:1080
 #proxy=myproxyhost
