@@ -171,6 +171,9 @@ depends=
 ref.release=
 
 # ftp, http, local, multi
+# none: no expected file download (for computed banks for example), > 3.0.10
+#       remote.files and local.files are not necessary in this case
+#       however a release must be set (from dependent bank or via a release file)
 protocol=ftp
 # for non local remote server
 # server=
