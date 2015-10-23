@@ -300,7 +300,7 @@ remote.file.1.params.key1 = value1
 remote.file.1.params.key2 = value2
 ```
 
-Example of directhttp for a release file:
+Example of directhttp for a release file ( >= 3.10):
 
 ```
 release.protocol=directhttp
