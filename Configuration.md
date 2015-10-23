@@ -185,6 +185,8 @@ remote.dir=/blast/db/FASTA/
 # Optional
 # release.protocol =
 # release.server =
+# release.url.method =
+# release.url.params =
 # release.remote.dir =
 release.file=
 release.regexp=
