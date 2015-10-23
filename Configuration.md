@@ -114,10 +114,6 @@ db.source => depends
 #Link copy property
 do.link.copy=true
 
-# directhttp
-target.dir=
-target.name=
-
 #Needed if data sources are contains in an archive
 log.files=true
 local.files.excluded=\\.panfs.*
@@ -238,6 +234,27 @@ protocol = directhttp
 => http://test.org/test/test.fa
 server = test.org
 remote.dir = test/test.fa
+# GET or POST
+# Optional, default = GET
+url.method = GET
+# Optional, save results as mytest.fa
+target.name = mytest.fa
+
+protocol = directhttp
+=> http://test.org/test/test.fa?key1=val1,key2=val2
+server = test.org
+remote.dir = test/test.fa
+# GET or POST
+# Optional, default = GET
+url.method = GET
+url.params=key1,key2
+key1.value=val1
+key2.value=val1
+# Optional, save results as mytest.fa
+target.name = mytest.fa
+
+
+
 
 protocol = directftp
 => ftp://test.org/test/test.fa
