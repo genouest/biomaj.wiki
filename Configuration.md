@@ -114,6 +114,9 @@ db.source => depends
 #Link copy property
 do.link.copy=true
 
+# directhttp
+target.dir=
+target.name=
 
 #Needed if data sources are contains in an archive
 log.files=true
@@ -230,6 +233,17 @@ Direct HTTP and FTP may cause a complete redownload at each update because last 
 remote.file.x.protocol, remote.file.x.server, remote.file.x.credentials are optional, if not set protocol, credentials and server properties are used.
 
 ```
+
+protocol = directhttp
+=> http://test.org/test/test.fa
+server = test.org
+remote.dir = test/test.fa
+
+protocol = directftp
+=> ftp://test.org/test/test.fa
+server = test.org
+remote.dir = test/test.fa
+
 protocol = multi
 => ftp://ftp.ncbi.org//musmusculus/chr1/chr1.fa
 remote.file.0.protocol = directftp
