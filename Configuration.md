@@ -182,9 +182,14 @@ server.credentials=
 # base url to search in, must start and end with a /
 remote.dir=/blast/db/FASTA/
 
+# Optional
+# release.protocol =
+# release.server =
+# release.remote.dir =
 release.file=
 release.regexp=
 release.file.compressed=
+
 
 # No leading slash
 # Can use **/* to download all files and directories
@@ -293,4 +298,17 @@ remote.file.1.method =  POST
 remote.file.1.params.keys = key1,key2
 remote.file.1.params.key1 = value1
 remote.file.1.params.key2 = value2
+```
+
+Example of directhttp for a release file:
+
+```
+release.protocol=directhttp
+release.server=plasmodb.org
+# For directhttp, remote.dir contains full url
+release.remote.dir=common/downloads/Current_Release/Build_number
+# Mandatory: save remote url under name release.file
+release.file=Build_number
+release.regexp=(\d+)
+release.file.compressed=
 ```
