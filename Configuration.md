@@ -143,6 +143,8 @@ It is possible to define *variables* and reuse them in the property file, exampl
     mysupervar=%(myvar)s/additional_value
     # properties can be called with the syntax  %(property_name)s
 
+2 additional properties are available, set by the process itself when the remote release is determined, localrelease and remoterelease. remoterelease matches the release found for the current run, and localrelease matches the release used locally (ex. myversion or myversion__2).
+
 
 ```
 db.fullname="my bank simple description"
