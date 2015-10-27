@@ -235,6 +235,8 @@ release.remote.dir=
 It is possible to define directly some URLS to download, and to define multiple ones in a single bank.
 Direct HTTP and FTP may cause a complete redownload at each update because last modification date may not been retreived from remote server.
 
+When *multi* is used, only directftp and directhttp protocols are available for files to download.
+
 remote.file.x.protocol, remote.file.x.server, remote.file.x.credentials are optional, if not set protocol, credentials and server properties are used.
 
 ```
