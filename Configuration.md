@@ -192,7 +192,6 @@ remote.dir=/blast/db/FASTA/
 # release.remote.dir =
 release.file=
 release.regexp=
-release.file.compressed=
 
 
 # No leading slash
@@ -316,5 +315,4 @@ release.remote.dir=common/downloads/Current_Release/Build_number
 # Mandatory: save remote url under name release.file
 release.file=Build_number
 release.regexp=(\d+)
-release.file.compressed=
 ```
