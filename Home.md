@@ -18,6 +18,11 @@ Previous release web site (download, doc, ...): http://biomaj.genouest.org/
 
 [[Pre and Post processes]]
 
+## Docker
+
+A Docker image for BioMAJ is available at https://hub.docker.com/r/osallou/biomaj-docker
+It is the latest stable release of the software. With this container, no install is required and you have a ready-to-run BioMAJ installation (single user mode).
+
 ## Support
 
 https://groups.google.com/forum/?hl=fr#!forum/biomaj
