@@ -185,6 +185,7 @@ server.credentials=
 remote.dir=/blast/db/FASTA/
 
 # Download timeout, in seconds.
+# From version >=3.0.13
 # If timeout is reached, retry the download. If fails again, exit with error
 # Default: 24h
 # Required if download freezes
