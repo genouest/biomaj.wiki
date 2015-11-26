@@ -184,6 +184,12 @@ server.credentials=
 # base url to search in, must start and end with a /
 remote.dir=/blast/db/FASTA/
 
+# Download timeout, in seconds.
+# If timeout is reached, retry the download. If fails again, exit with error
+# Default: 24h
+# Required if download freezes
+timeout.download=300
+
 # Optional
 # release.protocol =
 # release.server =
