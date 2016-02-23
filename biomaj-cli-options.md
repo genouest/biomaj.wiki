@@ -16,6 +16,9 @@ global.properties file is mandatory. If not specified, 'global.properties' will 
     [OPTIONAL]
     --bank xx / bank: Get status details of bank
 
+--status-ko: list of banks in error status (last run)
+  ( >= 3.0.14)
+
 --log DEBUG|INFO|WARN|ERR  [OPTIONAL]: set log level in logs for this run, default is set in global.properties file
 
 --update: Update bank
