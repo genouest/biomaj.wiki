@@ -81,6 +81,12 @@ files.num.threads=4
 #to keep more than one release increase this value
 keep.old.version=0
 
+# Optional: do not remove old sessions from database,when removing releases
+# > 3.0.15
+# keep.old.sessions = 1
+# Default: 0
+keep.old.sessions=0
+
 http.parse.dir.line=<img[\s]+src="[\S]+"[\s]+alt="\[DIR\]"[\s]*/?>[\s]*<a[\s]+href="([\S]+)/"[\s]*>.*([\d]{2}-[\w\d]{2,5}-[\d]{4}\s[\d]{2}:[\d]{2})
 http.parse.file.line=<img[\s]+src="[\S]+"[\s]+alt="\[[\s]+\]"[\s]*/?>[\s]<a[\s]+href="([\S]+)".*([\d]{2}-[\w\d]{2,5}-[\d]{4}\s[\d]{2}:[\d]{2})[\s]+([\d\.]+[MKG]{0,1})
 
