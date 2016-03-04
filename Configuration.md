@@ -82,7 +82,7 @@ files.num.threads=4
 keep.old.version=0
 
 # Optional: do not remove old sessions from database,when removing releases
-# > 3.0.15
+# >= 3.0.15
 # keep.old.sessions = 1
 # Default: 0
 keep.old.sessions=0
@@ -203,6 +203,7 @@ timeout.download=300
 # release.url.method =
 # release.url.params =
 # release.remote.dir =
+# release.format = "%Y-%m-%d"  >= 3.0.15
 release.file=
 release.regexp=
 
