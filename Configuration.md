@@ -29,6 +29,10 @@ db.name=biomaj
 ## Optional parameters
 
 ```
+# separator between bank name and release for directory
+# underscore as default
+# biomaj >= 3.0.16
+release.separator = _
 
 # List of user admin (linux user id, comma separated)
 # biomaj >= 3.0.1
