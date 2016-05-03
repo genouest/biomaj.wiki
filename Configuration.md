@@ -236,6 +236,8 @@ To extract release from a remote server
 
 ```
 # File path to release, optionally with regular expression to find file. If regexp is set and release.regexp is not set, extract release from expression in file name
+# For this to work, the definition of regexp for release.file needs to start with '^' and end with '$'
+# release.file=^filename_release_is_(\d+)_\.txt$
 release.file=
 # if file is not a regexp, extract release from regexp in downloaded file
 release.regexp=
