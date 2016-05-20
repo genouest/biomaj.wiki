@@ -1,6 +1,6 @@
 # Processes
 
-Processes can executed locally, via DRMAA on a cluster, or locally in a Docker container (experimental but functional).
+Processes can be executed locally, via DRMAA on a cluster, or locally in a Docker container (experimental but functional).
 
 ## Postprocesses
 
