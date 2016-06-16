@@ -96,7 +96,7 @@ http.parse.dir.line=<img[\s]+src="[\S]+"[\s]+alt="\[DIR\]"[\s]*/?>[\s]*<a[\s]+hr
 http.parse.file.line=<img[\s]+src="[\S]+"[\s]+alt="\[[\s]+\]"[\s]*/?>[\s]<a[\s]+href="([\S]+)".*([\d]{2}-[\w\d]{2,5}-[\d]{4}\s[\d]{2}:[\d]{2})[\s]+([\d\.]+[MKG]{0,1})
 # Biomaj >= 3.0.18
 # Optional date extract in HTTP protocol following python date regexp format (http://www.tutorialspoint.com/python/time_strptime.htm)
-http.parse.file.date.format=%d-%b-%Y %H:%M
+#http.parse.file.date.format=%d-%b-%Y %H:%M
 
 http.group.dir.name=1
 http.group.dir.date=2
