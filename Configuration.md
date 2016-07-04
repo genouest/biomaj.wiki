@@ -222,6 +222,8 @@ release.regexp=
 # remote.files = genomes/fasta/.*\.gz => save files in offline directory, keeping remote structure offlinedir/genomes/fasta/
 # remote.files = genomes/fasta/(.*\.gz) => save files in offline directory offlinedir/
 # remote.files = genomes/(fasta)/(.*\.gz) => save files in offline directory offlinedir/fasta
+# To manage a regexp selection but not use it as final file structure, prepend with :?
+# Example: remote.files = genomes/(?:fasta|flat)/.*\.gz => take directories fasta or flat but keep original structure when saving file.
 remote.files=^alu.*\.gz$
 
 # regexp to copy from downloaded files to production directory
