@@ -226,6 +226,14 @@ release.regexp=
 # Example: remote.files = genomes/(?:fasta|flat)/.*\.gz => take directories fasta or flat but keep original structure when saving file.
 remote.files=^alu.*\.gz$
 
+# Download files using specified file instead of listing remote.dir with remote.files
+# From version >= 3.0.20
+# remote.files will not be used to match files on remote server
+# remote.list is a json text file with format, see Remote file list chapter
+# If set, remote.files should be empty
+# remote.files = path_to_file.json 
+
+
 # regexp to copy from downloaded files to production directory
 # No leading slash
 local.files=^alu\.(a|n).*
@@ -342,3 +350,27 @@ release.remote.dir=common/downloads/Current_Release/Build_number
 release.file=Build_number
 release.regexp=(\d+)
 ```
+
+## Remote file list
+
+It is possible to extract with a preprocess a list of files to download, using defined protocol, server etc.
+This file must be generated in json format
+
+    remote.list = path_to_file.json
+
+Structure of the file must be compliant with the following definition:
+
+'''
+[{"name": "alu.n.gz", "root": "/blast/db/FASTA/"}, {"name": "alu.n.gz.md5", "root": "/blast/db/FASTA/"}]
+'''
+
+More information can be defined:
+
+'''
+[{"save_as": "alu.n.gz", "group": "ftp", "name": "alu.n.gz", "month": 11, "user": "anonymous", "year": 2003, "hash": "027577640cd7f182826abbf83e76050c", "permissions": "-r--r--r--", "root": "/blast/db/FASTA/", "day": "26", "size": "24465"}, {"save_as": "alu.n.gz.md5", "group": "ftp", "name": "alu.n.gz.md5", "month": 6, "user": "anonymous", "year": 2009, "hash": "98caf48b2f98cdf0c38bda8a74352266", "permissions": "-r--r--r--", "root": "/blast/db/FASTA/", "day": "15", "size": "43"}]
+'''
+
+Each additional field is optional.
+
+If year AND month AND day are not defined, then release parameters must be defined in the properties to extract a release information. If not present, they will be set to current date, so a new release will be detected each day.
+If file is deleted by a post-process, then, at next run, file will not be detected and BioMAJ will consider there is no new release.
