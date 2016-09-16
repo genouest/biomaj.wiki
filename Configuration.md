@@ -351,7 +351,7 @@ release.file=Build_number
 release.regexp=(\d+)
 ```
 
-## Remote file list
+## Remote file list (biomaj >= 3.0.20)
 
 It is possible to extract with a preprocess a list of files to download, using defined protocol, server etc.
 This file must be generated in json format
