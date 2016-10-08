@@ -18,6 +18,8 @@ Previous release web site (download, doc, ...): http://biomaj.genouest.org/
 
 [[Pre and Post processes]]
 
+[[Micro services architecture]]
+
 ## Docker
 
 A Docker image for BioMAJ is available at https://hub.docker.com/r/osallou/biomaj-docker
