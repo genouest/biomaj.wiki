@@ -33,9 +33,10 @@ Microservices provide BioMAJ with pre-configuration. It expects the following di
     biomaj |
            -> conf
            -> lock
-           -> data
+           -> db
            -> cache
            -> process
+           -> log
 
 
 ## With Docker
@@ -45,6 +46,40 @@ Microservices provide BioMAJ with pre-configuration. It expects the following di
 You need Docker and docker-compose.
 To deploy on multiple servers, you should use swarm to dispatch services on multiple nodes.
 On multi-node configuration, biomaj-docker directory should be accessible on all nodes, as well as biomaj conf and data directory.
+
+### Configuration
+
+Docker microservices are auto-configured. To override default configuration you can add biomaj-config volume to /etc/biomaj and modify property files in biomaj-config, example:
+
+    biomaj-download-message:
+        image: osallou/biomaj-test
+        volumes:
+            - ${BIOMAJ_DIR}/biomaj:/var/lib/biomaj/data
+            - ${BIOMAJ_DIR}/biomaj-config:/etc/biomaj
+        environment:
+            - BIOMAJ_USER_PASSWORD=${BIOMAJ_USER_PASSWORD}
+            - BIOMAJ_CONFIG=/etc/biomaj/config.yml
+            - REDIS_PREFIX=biomajdownload
+            - RABBITMQ_USER=biomaj
+
+Or you can redefine global.properties config variables with environment variables with syntax BIOMAJ_X_Y_Z for variable x.y.z, example:
+
+
+    biomaj-daemon-message:
+        image: osallou/biomaj-test
+        volumes:
+            - ${BIOMAJ_DIR}/biomaj:/var/lib/biomaj/data
+        environment:
+            - BIOMAJ_USER_PASSWORD=${BIOMAJ_USER_PASSWORD}
+            - BIOMAJ_CONFIG=/etc/biomaj/config.yml
+            - REDIS_PREFIX=biomajdaemon
+            - RABBITMQ_USER=biomaj
+            - RABBITMQ_PASSWORD=biomaj
+            - BIOMAJ_USE_LDAP=1
+            - BIOMAJ_LDAP_HOST=my.ldap.org
+        ....
+
+
 
 ### Deploy
 
@@ -59,12 +94,17 @@ To ease the install, you can configure BIOMAJ_DIR (see below) to be a subdirecto
     # Start services
     docker-compose up -d 
 
+You can then scale the number of service:
+
+    docker-compose scale biomaj-download-message=2
 
 Services will start with default configuration. docker-compose.yml can be updated to add other volumes, default ports etc...
 
 By default, databases and other services will use BIOMAJ_DIR subdirectories for persistence. If services are restarted, they will use those directories. Location can be updated in docker-compose.yml file.
 
-biomaj-cli must use biomaj-public-proxy as endpoint (port 5000 by default)
+biomaj-cli must use biomaj-public-proxy as endpoint (port 5000 by default):
+
+    biomaj-cli.py --proxy http://biomaj-publix-proxy:5000 --api-key XYZ --update --bank alu
 
 ## From sources
 
@@ -72,3 +112,21 @@ biomaj-cli must use biomaj-public-proxy as endpoint (port 5000 by default)
 
 ## Create users
 
+If not using LDAP, you must create users that will interact with BioMAJ.
+You can get back the api key fo the user with the --about-me option of the biomaj-cli once created.
+
+Connect to a biomaj-user instance:
+
+    docker exec -it BIOMAJUSER_INSTANCE_ID /bin/bash
+    #export BIOMAJ_USER=12345
+    #biomaj-create-user biomaj
+    Will return created user with api-key
+    
+
+## Status
+
+You can check services status at http://biomaj-public-proxy:5000/status
+
+or using API
+
+    curl http://biomaj-public-proxy:5000/api/daemon/status
