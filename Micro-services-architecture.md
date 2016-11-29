@@ -108,7 +108,40 @@ biomaj-cli must use biomaj-public-proxy as endpoint (port 5000 by default):
 
 ## From sources
 
+For example resources (configuration), check at https://github.com/genouest/biomaj-docker
 
+You need the following resources:
+
+* redis server
+* mongodb server
+* rabbitmq server
+* consul server
+* prometheus server
+* elasticsearch (optional)
+
+Install web proxies (internal and external), you should use Docker as they use automatic reload of configuration based on running components (see docker-compose.yml for example configuration)
+
+Install biomaj related package on hosts:
+
+    pip install biomaj-daemon
+    pip install biomaj-user
+    pip install biomaj-download
+    pip install biomaj-process
+
+For biomaj-watcher:
+
+    git clone https://github.com/genouest/biomaj-watcher
+    cd biomaj-watcher
+    python setup.py develop
+
+for each component, create a config.yml file based on example in biomaj-config and execute process:
+
+    export BIOMAJ_CONFIG=my_process_config_file.yml
+    COMMAND_TO_RUN
+
+COMMAND_TO_RUN should be the command specified in docker-compose.yml for each component.
+
+In my_process_config_file.yml, one should take care of setting correct url for each server (mongo, ...) as well as web/port (port on which component will listen to).
 
 ## Create users
 
