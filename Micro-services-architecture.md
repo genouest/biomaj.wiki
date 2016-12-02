@@ -151,8 +151,7 @@ You can get back the api key fo the user with the --about-me option of the bioma
 Connect to a biomaj-user instance:
 
     docker exec -it BIOMAJUSER_INSTANCE_ID /bin/bash
-    #export BIOMAJ_USER=12345
-    #biomaj-create-user biomaj
+    #biomaj-users --action create --user biomaj --email me@test.org --password 12345
     Will return created user with api-key
     
 
