@@ -131,7 +131,7 @@ Install biomaj related package on hosts:
     pip install biomaj-download
     pip install biomaj-process
     pip install biomaj-cron (optional)
-    pip install biomaj-ftp (optionalà
+    pip install biomaj-ftp (optional)
 
 For biomaj-watcher:
 
