@@ -80,6 +80,9 @@ Or you can redefine global.properties config variables with environment variable
         ....
 
 
+Most configuration variables from config.yml can be overriden with environment variables (see  def service_config_override of biomaj-core), for example
+
+    WEB_PORT=5010
 
 ### Deploy
 
