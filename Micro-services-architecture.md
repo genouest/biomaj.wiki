@@ -83,7 +83,7 @@ Or you can redefine global.properties config variables with environment variable
 
 ### Deploy
 
-To ease the install, you can configure BIOMAJ_DIR (see below) to be a subdirectory of biomaj-docker cloned repository
+To ease the install, you can configure BIOMAJ_DIR (see below) to be a subdirectory of biomaj-docker (https://github.com/genouest/biomaj-docker) cloned repository
 
     cd path_to_biomaj_install_dir
     git clone https://github.com/genouest/biomaj-docker
@@ -127,6 +127,8 @@ Install biomaj related package on hosts:
     pip install biomaj-user
     pip install biomaj-download
     pip install biomaj-process
+    pip install biomaj-cron (optional)
+    pip install biomaj-ftp (optionalà
 
 For biomaj-watcher:
 
